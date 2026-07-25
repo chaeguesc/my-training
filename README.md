@@ -2,6 +2,7 @@
 ## Here are some of the courses that I have completed
 
 
+- 2026 - [GitHub Actions - Udemy](./2026_Udemy-GitHub-Actions.pdf)
 - 2026 - [Terraform - Udemy](./2026_Udemy-Terraform.pdf)
 
 --
